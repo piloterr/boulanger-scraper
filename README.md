@@ -207,7 +207,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `gtin` | string |  |
 | `name` | string |  |
 | `brand` | string |  |
-| `color` | object |  |
+| `color` | null |  |
 | `image` | string |  |
 | `price` | number |  |
 | `images` | string[] |  |
@@ -386,12 +386,12 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].url` | string |  |
 | `results[].name` | string |  |
 | `results[].brand` | string |  |
-| `results[].color` | object |  |
+| `results[].color` | null |  |
 | `results[].image` | string |  |
 | `results[].price` | number |  |
-| `results[].rating` | object |  |
+| `results[].rating` | null |  |
 | `results[].seller` | string |  |
-| `results[].eco_tax` | object |  |
+| `results[].eco_tax` | null |  |
 | `results[].currency` | string |  |
 | `results[].in_stock` | boolean |  |
 | `results[].offer_id` | string |  |
@@ -401,12 +401,12 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].was_price` | number |  |
 | `results[].key_points` | string[] |  |
 | `results[].product_id` | string |  |
-| `results[].review_count` | object |  |
+| `results[].review_count` | null |  |
 | `results[].price_display` | string |  |
-| `results[].eco_tax_display` | object |  |
+| `results[].eco_tax_display` | null |  |
 | `results[].discount_display` | string |  |
-| `results[].installment_cost` | object |  |
-| `results[].installment_count` | object |  |
+| `results[].installment_cost` | null |  |
+| `results[].installment_count` | null |  |
 
 ## Code examples in other languages
 
