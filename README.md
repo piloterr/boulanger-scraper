@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Boulanger Product API](#boulanger-product-api) | `/v2/boulanger/product` | 2 | Read one Boulanger product from its URL or product id. You get price, brand, rating, seller, and specifications. |
-| [Boulanger Search API](#boulanger-search-api) | `/v2/boulanger/search` | 2 | Search Boulanger by keyword and page the product grid. Cards include price, brand, seller, and the product URL. |
+| [Boulanger Product API](#boulanger-product-api) | `/v2/boulanger/product` | 200 | Read one Boulanger product from its URL or product id. You get price, brand, rating, seller, and specifications. |
+| [Boulanger Search API](#boulanger-search-api) | `/v2/boulanger/search` | 200 | Search Boulanger by keyword and page the product grid. Cards include price, brand, seller, and the product URL. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Boulanger product from its URL or product id. You get price, brand, rating, seller, and specifications.
 
-`GET | POST https://api.piloterr.com/v2/boulanger/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/boulanger/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -232,7 +232,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Boulanger by keyword and page the product grid. Cards include price, brand, seller, and the product URL.
 
-`GET | POST https://api.piloterr.com/v2/boulanger/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/boulanger/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -450,7 +450,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/boulanger/product` **2**, `/v2/boulanger/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/boulanger/product` **200**, `/v2/boulanger/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Boulanger API return?
 
